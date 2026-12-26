@@ -1,136 +1,571 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>子どもの多様な学びを育む会in三重</title>
 <meta name="description" content="三重県内のフリースクール・親の会・居場所がつながる会です。お住まいの市町から、子どもに合う学びの場をさがせます。">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&display=swap">
-<link rel="stylesheet" href="common.css?v=20261227">
-<style>
-:root{--bg:#fff;--ink:#12303f;--sea:#0b6aa3;--sun:#ffd23f;--coral:#f2563f;--line:#c9dbe4;--focus:#f2563f;--r:99px;--body:"Zen Maru Gothic","Hiragino Maru Gothic ProN","Yu Gothic",sans-serif;--head:var(--body)}
-h1,h2{font-weight:900}
-header{position:sticky;top:0;z-index:5;background:var(--sea);color:#fff}
-header .in{display:flex;align-items:center;gap:24px;min-height:60px;padding-inline:max(5vw,20px);max-width:none}
-header a{text-decoration:none;font-weight:700}header nav{margin-left:auto;display:flex;gap:22px;font-size:15px}
-.hero{background:var(--sea);color:#fff;padding:12px max(5vw,20px) 0;overflow:hidden}
-.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(16px,4vw,60px);align-items:center}
-.hero h1{font-size:clamp(33px,4.5vw,58px);line-height:1.25}
-.hero h1 span{display:block}
-.hero .catch{font-size:clamp(17px,1.6vw,21px);font-weight:700;margin:20px 0 26px;text-align:left}
-.pick{display:flex;flex-wrap:wrap;gap:8px}
-.pick button{border:0;background:#fff;color:var(--ink);border-radius:99px;min-height:46px;padding:0 18px;font-weight:700}
-.pick button:hover,.pick button[aria-current=true]{background:var(--sun)}
-.pick i,.bar i{font-style:normal;margin-left:.45em;font-size:14px;color:#4a6573}
-.map{width:100%;height:auto;max-height:calc(100vh - 72px);margin-inline:auto;overflow:visible}
-.map path{fill:#fff;stroke:var(--sea);stroke-width:1.6;stroke-linejoin:round;transition:fill .2s}
-.map .has{fill:var(--sun);cursor:pointer}.map .has:hover,.map .on{fill:var(--coral)}
-.map text{font:700 17px var(--body);text-anchor:middle;fill:var(--ink);pointer-events:none;paint-order:stroke;stroke:var(--sun);stroke-width:4px;stroke-linejoin:round}
-.map .sea{fill:#a9d8f2;stroke:none;font-size:18px;letter-spacing:.3em}
-.map text.lit{fill:#fff;stroke:var(--coral)}
-.worry{background:var(--sun)}
-.worry .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,5vw,72px);align-items:start}
-.worry li{font-weight:700;font-size:18px;line-height:1.7;padding:13px 0;border-top:2px solid var(--ink)}
-.list{display:grid;grid-template-columns:270px minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
-.side{position:sticky;top:84px}.side .map{max-height:calc(100vh - 110px)}
-.side .map path{fill:#e3eef3;stroke:#fff}.side .map .has{fill:var(--sun)}.side .map .on{fill:var(--coral)}
-.side .map .sea{display:none}.side .map text{font-size:0}.side .map text.lit{font-size:40px;stroke-width:9px}
-.city{padding-bottom:26px}
-.city>h3{font-size:clamp(30px,4vw,46px);font-weight:900;color:var(--sea);margin-bottom:16px;scroll-margin-top:84px}
-.g{margin-bottom:44px;scroll-margin-top:84px}
-.g .shot{display:block;border-radius:18px;overflow:hidden}.g .pic{aspect-ratio:16/9}
-.thumbs button{border-radius:10px}
-.g h4{font-size:clamp(22px,2.4vw,28px);font-weight:900;line-height:1.4;margin:20px 0 2px}
-.g .sub{font-size:14px;margin:0 0 8px;text-align:left}
-.kinds{margin:8px 0 16px}.kinds b{background:var(--sea);color:#fff}.kinds span{border:1px solid var(--sea);color:var(--sea);padding-block:2px}
-.wait{background:#fff5cf;border-radius:18px;padding:18px 22px;margin-bottom:30px}
-.wait p{margin:0;font-size:14px}.wait li{font-weight:700;padding:4px 0}
-.policy{background:#e2f3fb}.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px);margin:30px 0 16px}.cols h3{color:var(--sea);margin-bottom:8px}
-.contact{background:var(--sea);color:#fff}.contact .in{max-width:820px}.contact h2{margin-bottom:18px}
-.mail{background:var(--sun);color:var(--ink);border-radius:18px;margin-top:10px}
-footer{background:#084f7b;color:#fff;padding:26px max(5vw,20px);font-size:14px}footer p{margin:0;text-align:left}
-.bar{display:none}
-@media(max-width:860px){
- header nav{display:none}header .in{min-height:50px}
- .hero .in{grid-template-columns:1fr}.hero{padding-top:18px}.map{max-height:none;width:min(100%,430px)}
- .hero .catch{font-size:16px}.worry .in,.cols{grid-template-columns:1fr}
- .list{grid-template-columns:1fr}.side{display:none}
- .bar{display:flex;position:sticky;top:50px;z-index:4;gap:6px;overflow-x:auto;background:#fff;padding:9px 20px;margin-inline:-20px;border-bottom:1px solid var(--line)}
- .bar button{flex:none;border:0;border-radius:99px;background:#e2f3fb;font-weight:700;min-height:44px;padding:0 16px}.bar [aria-current=true],.bar [aria-current=true] i{background:var(--coral);color:#fff}
- html{scroll-padding-top:124px}.city>h3,.g{scroll-margin-top:124px}
-}
-</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;700&display=swap">
+<link rel="stylesheet" href="assets/style.css?v=2026122707">
 </head>
 <body>
-<header><div class="in"><a href="#top">育む会 in 三重</a><nav><a href="#groups">団体をさがす</a><a href="#policy">学校以外の学び</a><a href="#about">会について</a><a href="#contact">相談する</a></nav></div></header>
+
+<header class="site-header">
+  <div class="inner">
+    <p class="site-title"><a href="#top">子どもの多様な学びを育む会 in 三重</a></p>
+    <nav class="site-nav">
+      <a href="#top" data-nav="top">ホーム</a>
+      <a href="#groups" data-nav="groups">加盟団体</a>
+      <a href="#about" data-nav="about">会について</a>
+      <a href="#contact" data-nav="contact">お問い合わせ</a>
+    </nav>
+  </div>
+  <div class="citybar">
+    <div class="inner">
+      <span class="label">市町でさがす</span>
+      <div class="row" id="cityRow"></div>
+    </div>
+  </div>
+</header>
+
 <main>
-<section class="hero" id="top"><div class="in">
-  <div><h1><span>子どもの</span><span>多様な学びを</span><span>育む会 in 三重</span></h1>
-  <p class="catch">フリースクール、親の会、居場所。<br>子どもに合う学びの場が、三重にはあります。</p>
-  <p>県内の<span data-total></span>団体がつながっています。お住まいの市町を選んでください。</p>
-  <div class="pick" id="pick"></div></div>
-  <svg class="map" id="bigmap"></svg>
-</div></section>
 
-<section class="band worry"><div class="in" id="worry"></div></section>
+  <!-- ===== ホーム ===== -->
+  <section id="top" class="hero">
+    <h1><span class="w">子どもの</span><span class="w">多様な学びを</span><span class="w">育む会</span><span class="in">in 三重</span></h1>
+    <p class="catch">フリースクール、親の会、居場所。<br>子どもに合う学びの場が、三重にはあります。</p>
+    <p class="lead">三重県内の23のフリースクール・親の会・居場所がつながっています。</p>
+    <p>自分らしく安心してすごせる居場所を、学びの場を、学びのスタイルを、<br>子どもたちが自由に選択しやすくなる社会を目指して活動しています。</p>
+    <div class="actions">
+      <a class="btn" href="#groups">お住まいの市町から団体をさがす</a>
+      <a class="btn ghost" href="#contact">会に問い合わせる</a>
+    </div>
+  </section>
 
-<section class="band" id="groups"><div class="in">
-  <h2>三重県内の<span data-total></span>団体</h2>
-  <p style="margin:14px 0 34px">北から順に並べています。気になる団体が見つかりましたら、各団体へ直接お問い合わせください。ご不明な点は、育む会にご連絡ください。</p>
-  <div class="bar" id="bar"></div>
-  <div class="list"><div class="side"><svg class="map" id="sidemap"></svg></div><div id="cities"></div></div>
-</div></section>
+  <section class="narrow reveal">
+    <p class="kicker">こんなことで困っていませんか</p>
+    <h2>ひとりで悩まず、まずは相談を</h2>
+    <div class="card pink">
+      <ul class="plain">
+        <li>学校に行くことが難しいけれど、どうしてよいのか悩んでいる</li>
+        <li>学校とはまた違う、体を動かしたりパソコンやゲームができるような学びの場所は他にもないかな？</li>
+        <li>フリースクールや支援の情報が知りたい</li>
+        <li>進路や学び方の選択肢を拡げたい</li>
+        <li>同じ思いを持つ保護者とつながりたい</li>
+      </ul>
+    </div>
+  </section>
 
-<section class="band policy" id="policy"><div class="in" data-html="policy"></div></section>
-<section class="band" id="about"><div class="in" data-html="about"></div></section>
-<section class="band contact" id="contact"><div class="in" data-html="contact"></div></section>
+  <section class="reveal">
+    <p class="kicker">学校以外の学びについて</p>
+    <h2>学校以外の場で学ぶことは、国の方針でも認められています</h2>
+    <div class="pillars">
+      <div class="pillar">
+        <div class="ico a">📗</div>
+        <h3>教育機会確保法（2016年）</h3>
+        <p>不登校の子どもには休養が必要な場合があること、学校以外の場での多様で適切な学習活動が重要であることを踏まえて支援する、と法律に定められています。</p>
+      </div>
+      <div class="pillar">
+        <div class="ico b">🏫</div>
+        <h3>文部科学省の通知（2019年）</h3>
+        <p>「不登校児童生徒への支援の在り方について」では、支援の目標は「学校に登校する」という結果だけではなく、子どもが社会的に自立することだとされています。</p>
+      </div>
+      <div class="pillar">
+        <div class="ico c">✅</div>
+        <h3>出席扱いになることも</h3>
+        <p>フリースクールなどで学んだ日は、一定の要件のもと、在籍している学校の校長の判断で出席扱いにできます。まずは学校に相談してみてください。</p>
+      </div>
+    </div>
+    <p class="note">不登校の小・中学生は全国で35万人を超えています（文部科学省 令和7年度「児童生徒の問題行動・不登校等生徒指導上の諸課題に関する調査」）。特別なことではありません。</p>
+  </section>
+
+  <!-- ===== 加盟団体 ===== -->
+  <section id="groups">
+    <p class="kicker">加盟団体</p>
+    <h2>三重県内 23団体</h2>
+    <p>市町ごとに並べています。画面上部の市町でしぼり込めます。写真をおすと大きく見られます。</p>
+
+    <p class="note" style="margin-top:12px">気になる団体が見つかりましたら、各団体へ直接お問い合わせください。ご不明な点、その他のご相談は、育む会にご連絡ください。</p>
+
+    <div class="filterline">
+      <span class="flabel">フィルタ</span>
+      <div class="kinds" id="kindRow"></div>
+    </div>
+    <div class="filterline">
+      <span class="flabel">市町</span>
+      <div class="kinds cityset" id="cityRow2"></div>
+    </div>
+    <div class="card flat roster" id="roster">
+      <p class="kicker">加盟団体一覧</p>
+      <div id="rosterBody"></div>
+    </div>
+
+    <p class="count" id="count"></p>
+    <div id="list"></div>
+
+    <div class="card flat" style="margin-top:36px">
+      <p class="kicker">カードに付いている札について</p>
+      <div class="legend">
+        <div><span class="tag gaku">学習</span>座学による学習</div>
+        <div><span class="tag tai">体験</span>体験型の学習</div>
+        <div><span class="tag sou">相談</span>保護者やお子さんの相談・語らいの場</div>
+        <div><span class="tag asobi">遊び</span>保護者やお子さんの遊び・体験の場</div>
+        <div><span class="tag hoka">その他</span>探究、プログラミングなど、そのほかの活動</div>
+      </div>
+      <p class="note">費用や活動日は変わることがあります。最新の情報は各団体、または会にご確認ください。</p>
+    </div>
+  </section>
+
+  <!-- ===== 会について ===== -->
+  <section id="about">
+    <p class="kicker">会について</p>
+    <h2>三重県内の学び場と支援者がつながる会です</h2>
+
+    <div class="about-grid">
+      <div>
+        <div class="card sky reveal">
+          <h3 style="margin-top:0">目指していること</h3>
+          <p>子どもの多様な学びの選択肢を増やす活動を行うことにより、<strong>子どもの人権が尊重される教育環境を創る</strong>こと。これが会の目的です。</p>
+          <p>自分らしく安心してすごせる居場所を、学びの場を、学びのスタイルを、子どもたちが自由に選択しやすくなる社会を目指しています。</p>
+        </div>
+        <div class="card reveal">
+          <h3 style="margin-top:0">行っている活動</h3>
+          <ul class="plain">
+            <li>普及啓発のためのイベントの実施</li>
+            <li>子どもの多様な学び場創設のための支援</li>
+            <li>相談窓口および相談会の運営</li>
+            <li>相談者が学び場を選択する支援</li>
+            <li>子どもの多様な学び場の実態調査</li>
+            <li>その他、目的の達成に必要な活動</li>
+          </ul>
+        </div>
+      </div>
+      <div>
+        <div class="card flat reveal">
+          <h3 style="margin-top:0">これまでの歩み</h3>
+          <ul class="timeline">
+            <li><span class="t">2022年8月</span>会を設立</li>
+            <li><span class="t">2022年10月</span>「夢みる小学校」上映会・堀真一郎氏講演会</li>
+            <li><span class="t">2023年7月</span>加盟団体の合同キャンプ</li>
+            <li><span class="t">2023年10月</span>「みんなの学校」上映会・木村泰子氏講演会</li>
+            <li><span class="t">2024年3月</span>多様な学びフェス</li>
+            <li><span class="t">2025年9月</span>親子の居場所・多様な学び相談＆座談会（四日市市・津市）</li>
+            <li><span class="t">2026年8月</span>ワンストップ型の保護者相談会（四日市市）</li>
+          </ul>
+        </div>
+        <div class="card reveal">
+          <h3 style="margin-top:0">会員について</h3>
+          <table>
+            <tr><th>正会員</th><td>会の目的に賛同し、子どもの多様な学び場を創ることに寄与する会員。総会での議決権があります。<br>会費：団体 年3,000円／個人 年2,000円<br>※団体には、個人が運営する任意団体やスクールも含みます。</td></tr>
+            <tr><th>賛助会員</th><td>会の目的に賛同し、支援を行う会員。会費はいただきません。</td></tr>
+          </table>
+          <p class="note">入会をご希望の方は、入会申込書をご提出いただき、理事会の承認を経て入会となります。まずはお問い合わせください。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== お問い合わせ ===== -->
+  <section id="contact" class="narrow reveal">
+    <p class="kicker">お問い合わせ</p>
+    <h2>まずは、いまの状況をお聞かせください</h2>
+    <div class="card green">
+      <p>「どこに相談したらいいかわからない」という段階でも構いません。お住まいの地域と、いま困っていることを書いてお送りください。会から各スクール・居場所へおつなぎします。お子さんご本人からのご連絡も歓迎します。</p>
+      <a class="btn green" href="mailto:miekodomo.ground@gmail.com">miekodomo.ground@gmail.com にメールする</a>
+    </div>
+  </section>
+
 </main>
-<footer><p>子どもの多様な学びを育む会 in 三重（2022年8月1日設立）</p><p>地図：国土数値情報（行政区域データ）（国土交通省）を加工して作成</p></footer>
 
-<script src="data.js?v=20261227"></script><script src="map.js?v=20261227"></script><script src="common.js?v=20261227"></script>
+<footer class="site-footer">
+  <div class="inner">
+    <p class="name">子どもの多様な学びを育む会 in 三重</p>
+    <p>2022年8月1日設立</p>
+    <p><a href="mailto:miekodomo.ground@gmail.com">miekodomo.ground@gmail.com</a></p>
+    <a class="totop" href="#top">↑ ページの先頭へ</a>
+  </div>
+</footer>
+
+<!-- ライトボックス -->
+<div id="lb" role="dialog" aria-modal="true" aria-label="写真の拡大表示">
+  <button id="lbclose" aria-label="閉じる">×</button>
+  <button class="lbbtn" id="lbprev" aria-label="前へ">‹</button>
+  <div id="lbstage"><img id="lbimg" alt=""></div>
+  <button class="lbbtn" id="lbnext" aria-label="次へ">›</button>
+  <div id="lbinfo"><div class="t"></div><div class="s"></div></div>
+</div>
+
+<script src="assets/groups.js?v=2026122707"></script>
 <script>
-{
-  const $ = id => document.getElementById(id);
-  const inCity = c => [GROUPS.filter(g => g.city === c), WAITING.filter(w => w[0] === c)];
-  const count = c => { const [a, b] = inCity(c); return a.length + b.length; };
-  const w = html.worries(); $("worry").innerHTML = `<div>${w.split("<ul>")[0]}</div><ul>${w.split("<ul>")[1]}`;
-
-  const NUDGE = {"菰野町":[-12,0],"四日市市":[4,6],"亀山市":[-6,4],"鈴鹿市":[6,6],"津市":[0,-20],"伊賀市":[0,0],"松阪市":[10,0],"志摩市":[4,6],"熊野市":[10,0]};
-  function drawMap(el){
-    el.setAttribute("viewBox", `-6 -6 ${MIE.w + 12} ${MIE.h + 12}`);
-    el.setAttribute("role", "img"); el.setAttribute("aria-label", "三重県の市町の地図。黄色の市町に加盟団体があります");
-    el.innerHTML = Object.entries(MIE.paths).map(([n, d]) => `<path d="${d}" data-c="${n}"${CITIES.includes(n) ? ' class="has"' : ""}><title>${n}</title></path>`).join("")
-      + CITIES.filter(c => MIE.cent[c]).map(c => { const [x, y] = MIE.cent[c], [a, b] = NUDGE[c] || [0, 0]; return `<text x="${x + a}" y="${y + b + 6}" data-t="${c}">${c}</text>`; }).join("")
-      + `<text class="sea" x="500" y="330">伊勢湾</text><text class="sea" x="380" y="800">熊野灘</text>`;
-    el.addEventListener("click", e => { const p = e.target.closest(".has"); if(p) go(p.dataset.c); });
+(function(){
+  /* ---------- 出現アニメーション ---------- */
+  function setupReveal(){
+    var els = document.querySelectorAll(".reveal:not(.in)");
+    if(!("IntersectionObserver" in window)){
+      for(var i=0;i<els.length;i++){ els[i].classList.add("in"); }
+      return;
+    }
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); }
+      });
+    },{ threshold:.01 });
+    for(var j=0;j<els.length;j++){ io.observe(els[j]); }
   }
-  const go = c => $("c-" + CITIES.indexOf(c)).scrollIntoView();
-  drawMap($("bigmap")); drawMap($("sidemap"));
 
-  const btns = CITIES.map(c => `<button type="button" data-go="${c}">${c}<i>${count(c)}</i></button>`).join("");
-  $("pick").innerHTML = btns; $("bar").innerHTML = btns;
-  document.addEventListener("click", e => { const b = e.target.closest("[data-go]"); if(b) go(b.dataset.go); });
+  /* ---------- ナビの現在地 ---------- */
+  (function(){
+    var links = document.querySelectorAll(".site-nav a[data-nav]");
+    var ids = ["top","groups","about","contact"];
+    function update(){
+      var y = window.scrollY + 160;
+      var cur = "top";
+      for(var i=0;i<ids.length;i++){
+        var el = document.getElementById(ids[i]);
+        if(el && el.offsetTop <= y){ cur = ids[i]; }
+      }
+      for(var k=0;k<links.length;k++){
+        links[k].classList.toggle("on", links[k].getAttribute("data-nav") === cur);
+      }
+    }
+    window.addEventListener("scroll", update, { passive:true });
+    update();
+  })();
 
-  $("cities").innerHTML = CITIES.map((c, i) => {
-    const [gs, ws] = inCity(c);
-    return `<section class="city" data-city="${c}"><h3 id="c-${i}">${c}</h3>`
-      + gs.map(g => `<article class="g" id="${g.id}"><div class="shot">${pic(g)}</div>${thumbs(g)}<h4>${E(g.name)}</h4>${g.sub ? `<p class="sub">${E(g.sub)}</p>` : ""}${kinds(g)}${intro(g)}${facts(g)}${note(g)}</article>`).join("")
-      + (ws.length ? `<div class="wait"><ul>${ws.map(x => `<li>${E(x[1])}</li>`).join("")}</ul><p>くわしい紹介は準備中です。</p></div>` : "") + `</section>`;
-  }).join("");
+  /* ---------- 一覧 ---------- */
+  var KINDS = ["フリースクール","親の会","居場所","その他"];
+  var selCity = "all";
+  var selKind = "all";
+  var cityRow = document.getElementById("cityRow");
+  var cityRow2 = document.getElementById("cityRow2");
+  var kindRow = document.getElementById("kindRow");
+  var list    = document.getElementById("list");
+  var count   = document.getElementById("count");
 
-  /* 読んでいる市町を地図の上で光らせる */
-  let cur = "";
-  function mark(){
-    let now = CITIES[0];
-    document.querySelectorAll(".city").forEach(s => { if(s.getBoundingClientRect().top < innerHeight * .4) now = s.dataset.city; });
-    if(now === cur) return; cur = now;
-    document.querySelectorAll("#sidemap path").forEach(p => p.classList.toggle("on", p.dataset.c === now));
-    document.querySelectorAll("#sidemap text").forEach(t => t.classList.toggle("lit", t.dataset.t === now));
-    document.querySelectorAll("#bar button").forEach(b => { const on = b.dataset.go === now; b.setAttribute("aria-current", on); if(on) $("bar").scrollTo({left: b.offsetLeft - 60}); });
+  function chip(text, on, handler){
+    var b = document.createElement("button");
+    b.className = "chip" + (on ? " on" : "");
+    b.type = "button";
+    b.textContent = text;
+    b.addEventListener("click", handler);
+    return b;
   }
-  addEventListener("scroll", mark, {passive: true}); mark();
-}
+
+  /* 固定ヘッダーのぶんだけ、アンカー移動の着地点を下げる */
+  function syncScrollPadding(){
+    var h = document.querySelector(".site-header");
+    document.documentElement.style.scrollPaddingTop = ((h ? h.offsetHeight : 110) + 14) + "px";
+  }
+  syncScrollPadding();
+  window.addEventListener("resize", syncScrollPadding);
+  window.addEventListener("load", syncScrollPadding);
+
+  /* 「ホーム」「ページの先頭へ」は本当の最上部へ戻す */
+  Array.prototype.forEach.call(document.querySelectorAll('a[href="#top"]'), function(a){
+    a.addEventListener("click", function(e){
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      if(history.replaceState){ history.replaceState(null, "", location.pathname + location.search); }
+    });
+  });
+
+  function headerOffset(){
+    var h = document.querySelector(".site-header");
+    return (h ? h.offsetHeight : 110) + 14;
+  }
+
+  function scrollToCity(city){
+    var el = document.querySelector('.city-block[data-city="' + city + '"]');
+    if(!el){ jumpToList(); return; }
+    window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - headerOffset(), behavior: "smooth" });
+  }
+
+  function jumpToList(){
+    var top = document.getElementById("groups").offsetTop - 140;
+    if(window.scrollY > top){ window.scrollTo({ top: top, behavior: "smooth" }); }
+  }
+
+  function buildFilters(){
+    [cityRow, cityRow2].forEach(function(box){
+      if(!box) return;
+      box.innerHTML = "";
+      box.appendChild(chip("すべて", selCity === "all", function(){ selCity = "all"; render(); jumpToList(); }));
+      CITY_ORDER.forEach(function(c){
+        box.appendChild(chip(c, selCity === c, function(){
+          selCity = (selCity === c ? "all" : c); render();
+          if(selCity === "all"){ jumpToList(); } else { scrollToCity(c); }
+        }));
+      });
+    });
+    kindRow.innerHTML = "";
+    kindRow.appendChild(chip("すべて", selKind === "all", function(){ selKind = "all"; render(); }));
+    KINDS.forEach(function(k){
+      kindRow.appendChild(chip(k, selKind === k, function(){ selKind = (selKind === k ? "all" : k); render(); }));
+    });
+  }
+
+  function match(g){
+    if(selCity !== "all" && g.city !== selCity) return false;
+    if(selKind !== "all" && g.kind.indexOf(selKind) < 0) return false;
+    return true;
+  }
+
+  function row(dl, label, value, isLink){
+    var dt = document.createElement("dt");
+    dt.textContent = label;
+    dl.appendChild(dt);
+    var dd = document.createElement("dd");
+    if(Array.isArray(value) && value.length){
+      /* サイト・SNSが複数あるとき：{label, href} を1行ずつ並べる */
+      value.forEach(function(v, i){
+        if(i > 0){ dd.appendChild(document.createElement("br")); }
+        var la = document.createElement("a");
+        la.href = v.href; if(/^http/.test(v.href)){ la.target = "_blank"; la.rel = "noopener"; }
+        la.textContent = v.label || v.href.replace(/^https?:\/\//, "").replace(/\/$/, "");
+        dd.appendChild(la);
+      });
+    }else if(value && !Array.isArray(value)){
+      if(isLink){
+        var a = document.createElement("a");
+        a.href = value; a.target = "_blank"; a.rel = "noopener";
+        a.textContent = value.replace(/^https?:\/\//, "").replace(/\/$/, "");
+        dd.appendChild(a);
+      }else{
+        dd.textContent = value;
+      }
+    }else{
+      dd.className = "un";
+      dd.textContent = "確認中";
+    }
+    dl.appendChild(dd);
+  }
+
+  function card(g, idx, wide){
+    var d = document.createElement("div");
+    d.className = "group" + (wide ? " wide" : "");
+    d.id = "g" + idx;
+
+    var ph = document.createElement("div");
+    ph.className = "photo";
+    var img = document.createElement("img");
+    img.src = g.photos[0];
+    img.alt = g.name;
+    img.loading = "lazy";
+    ph.appendChild(img);
+    var kd = document.createElement("span");
+    kd.className = "kindlabel";
+    kd.textContent = (g.kind && g.kind.length) ? g.kind.join("・") : "種別 確認中";
+    ph.appendChild(kd);
+    ph.addEventListener("click", function(){ openLb(idx, 0); });
+    var media = document.createElement("div");
+    media.className = "media";
+    media.appendChild(ph);
+    /* サブの写真：メインの下に並べる。押すとその写真が大きく開く */
+    if(g.photos.length > 1){
+      var th = document.createElement("div");
+      th.className = "thumbs";
+      th.style.gridTemplateColumns = "repeat(" + Math.max(3, g.photos.length - 1) + ",1fr)";
+      g.photos.slice(1).forEach(function(p, i){
+        var tb = document.createElement("button");
+        tb.type = "button";
+        tb.setAttribute("aria-label", g.name + "の写真" + (i + 2) + "を大きく見る");
+        var ti = document.createElement("img");
+        ti.src = p; ti.alt = ""; ti.loading = "lazy";
+        tb.appendChild(ti);
+        tb.addEventListener("click", function(){ openLb(idx, i + 1); });
+        th.appendChild(tb);
+      });
+      media.appendChild(th);
+    }
+    d.appendChild(media);
+
+    var body = document.createElement("div");
+    body.className = "body";
+
+    var n = document.createElement("p");
+    n.className = "name";
+    n.textContent = g.name;
+    body.appendChild(n);
+
+    if(g.sub){
+      var sb = document.createElement("p");
+      sb.className = "subname";
+      sb.textContent = g.sub;
+      body.appendChild(sb);
+    }
+
+    var tg = document.createElement("p");
+    tg.className = "tags";
+    g.tags.forEach(function(t){
+      var s = document.createElement("span");
+      s.className = "tag " + t[0];
+      s.textContent = t[1];
+      tg.appendChild(s);
+    });
+    body.appendChild(tg);
+
+    var intro = document.createElement("p");
+    intro.className = "intro" + (g.sample ? " sample" : "");
+    intro.textContent = g.intro;
+    body.appendChild(intro);
+
+    var dl = document.createElement("dl");
+    row(dl, "対象",   g.age);
+    row(dl, "活動日", g.days);
+    row(dl, "費用",   g.fee);
+    row(dl, "場所",   g.place);
+    row(dl, "連絡先", g.contact);
+    row(dl, "サイト", g.url, true);
+    body.appendChild(dl);
+
+    if(g.note){
+      var nt = document.createElement("p");
+      nt.className = "note";
+      nt.style.marginTop = "10px";
+      nt.textContent = g.note;
+      body.appendChild(nt);
+    }
+
+    d.appendChild(body);
+    return d;
+  }
+
+  function buildRoster(){
+    var box = document.getElementById("rosterBody");
+    if(!box) return;
+    box.innerHTML = "";
+    CITY_ORDER.forEach(function(city){
+      var idxs = [];
+      GROUPS.forEach(function(g, i){ if(g.city === city){ idxs.push(["g" + i, g.name]); } });
+      WAITING.forEach(function(w, i){ if(w[0] === city){ idxs.push(["w" + i, w[1]]); } });
+      if(idxs.length === 0) return;
+      var line = document.createElement("p");
+      line.className = "roster-line";
+      var c = document.createElement("button");
+      c.type = "button";
+      c.className = "roster-city";
+      c.textContent = city;
+      c.addEventListener("click", function(){ scrollToCity(city); });
+      line.appendChild(c);
+      var names = document.createElement("span");
+      names.className = "roster-names";
+      line.appendChild(names);
+      idxs.forEach(function(i, n){
+        if(n > 0){
+          var sep = document.createElement("span");
+          sep.className = "roster-sep";
+          sep.textContent = "／";
+          names.appendChild(sep);
+        }
+        var a = document.createElement("button");
+        a.type = "button";
+        a.className = "roster-name";
+        a.textContent = i[1];
+        a.addEventListener("click", function(){
+          selCity = "all"; selKind = "all"; render();
+          var el = document.getElementById(i[0]);
+          if(!el) return;
+          window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - headerOffset(), behavior: "smooth" });
+          el.classList.add("flash");
+          setTimeout(function(){ el.classList.remove("flash"); }, 1600);
+        });
+        names.appendChild(a);
+      });
+      box.appendChild(line);
+    });
+  }
+
+  function render(){
+    buildFilters();
+    buildRoster();
+    var hit = GROUPS.filter(match);
+    var wait = selKind === "all" ? WAITING.filter(function(w){ return selCity === "all" || w[0] === selCity; }) : [];
+    count.textContent = (hit.length + wait.length) + "団体" + (selKind === "all" ? "" : "（くわしい紹介のある団体から）");
+    list.innerHTML = "";
+    if(hit.length + wait.length === 0){
+      var p = document.createElement("p");
+      p.className = "note";
+      p.textContent = "条件に合う団体が見つかりませんでした。絞り込みを減らしてみてください。";
+      list.appendChild(p);
+      return;
+    }
+    CITY_ORDER.forEach(function(city){
+      var inCity = hit.filter(function(g){ return g.city === city; });
+      var waits = wait.filter(function(w){ return w[0] === city; });
+      if(inCity.length + waits.length === 0) return;
+      var block = document.createElement("div");
+      block.className = "city-block";
+      block.setAttribute("data-city", city);
+      var h = document.createElement("div");
+      h.className = "city-name";
+      h.textContent = city + "（" + (inCity.length + waits.length) + "）";
+      block.appendChild(h);
+      var grid = document.createElement("div");
+      grid.className = "group-grid n" + Math.min(inCity.length, 3);
+      inCity.forEach(function(g){ grid.appendChild(card(g, GROUPS.indexOf(g), inCity.length === 1)); });
+      if(inCity.length){ block.appendChild(grid); }
+      if(waits.length){
+        var wg = document.createElement("div");
+        wg.className = "wait-grid";
+        waits.forEach(function(w){
+          var c = document.createElement("div");
+          c.className = "waitcard"; c.id = "w" + WAITING.indexOf(w);
+          c.innerHTML = '<p class="name"></p><p class="note">くわしい紹介は準備中です</p>';
+          c.querySelector(".name").textContent = w[1];
+          wg.appendChild(c);
+        });
+        block.appendChild(wg);
+      }
+      list.appendChild(block);
+    });
+    setupReveal();
+  }
+
+  /* ---------- ライトボックス ---------- */
+  var lb = document.getElementById("lb");
+  var lbimg = document.getElementById("lbimg");
+  var lbt = lb.querySelector("#lbinfo .t");
+  var lbs = lb.querySelector("#lbinfo .s");
+  var curG = 0, curP = 0;
+
+  function showLb(){
+    var g = GROUPS[curG];
+    lbimg.src = g.photos[curP];
+    lbimg.alt = g.name;
+    lbt.textContent = g.name + (g.sub ? "（" + g.sub + "）" : "");
+    lbs.textContent = g.city + "　　" + (curP + 1) + " / " + g.photos.length;
+  }
+  function openLb(gi, pi){
+    curG = gi; curP = pi;
+    showLb();
+    lb.classList.add("open");
+    document.body.style.overflow = "hidden";
+  }
+  function closeLb(){
+    lb.classList.remove("open");
+    document.body.style.overflow = "";
+  }
+  function step(d){
+    var n = GROUPS[curG].photos.length;
+    curP = (curP + d + n) % n;
+    showLb();
+  }
+  document.getElementById("lbclose").addEventListener("click", closeLb);
+  document.getElementById("lbprev").addEventListener("click", function(){ step(-1); });
+  document.getElementById("lbnext").addEventListener("click", function(){ step(1); });
+  lb.addEventListener("click", function(e){ if(e.target === lb || e.target.id === "lbstage"){ closeLb(); } });
+  document.addEventListener("keydown", function(e){
+    if(!lb.classList.contains("open")) return;
+    if(e.key === "Escape") closeLb();
+    if(e.key === "ArrowLeft") step(-1);
+    if(e.key === "ArrowRight") step(1);
+  });
+
+  render();
+  setupReveal();
+})();
 </script>
+
 </body>
 </html>
